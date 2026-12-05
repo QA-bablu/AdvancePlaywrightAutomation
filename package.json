@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "playwright": "^1.57.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.1"
+  },
+  "scripts": {
+
+    "test":"npx playwright test"
+  }
+}
